@@ -2,7 +2,6 @@
 
 #include <unistd.h>
 #include <sys/mman.h>
-#include <iostream>
 
 #include "../sys_base.hpp"
 
